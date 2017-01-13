@@ -1,5 +1,5 @@
 #Really Useful Graphics Engine
-##An experiment in Simplified, highly- UI Design (We will see if it's actually useful)
+##An experiment in ultra-simplified UI Design (We will see if it's actually "useful")
 
 ###Goals
 ####Develop a completely UI agnostic graphics description SDK (.NET Core)
